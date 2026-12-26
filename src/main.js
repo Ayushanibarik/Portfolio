@@ -422,6 +422,147 @@ const projects = [
       "Rapid-deployment emergency coordination system",
     ],
   },
+  {
+    title: "ZeroTrust Twin",
+    link: "https://github.com/Ayushanibarik/ZeroTrust",
+    linkLabel: "github repo",
+    year: 2026,
+    tagline: "Autonomous Red-vs-Blue Security Digital Twin & Self-Patching Cyber Range.",
+    description: `A local, loopback-only autonomous security digital twin that spins up an isolated microservice (NovaPay Ledger Twin), maps its live attack-surface graph, and runs automated Red-vs-Blue duels.
+
+    An autonomous Red Team agent proves real exploitability with executable HTTP PoCs (IDOR, SQLi, 8-way race-condition double-spend, mass-assignment privesc, reflected XSS, path traversal, and multi-step chains), while the Blue Team agent applies surgical code-level patches, replays exploits to verify remediation, runs business-logic regression checks, and logs every action in a SHA-256 tamper-evident Battle Ledger.`,
+    techStack: [
+      "TypeScript",
+      "Node.js",
+      "React",
+      "CSS",
+      "STRIDE Threat Modeling",
+      "SHA-256 Hash Ledger",
+    ],
+    highlights: [
+      "Executable HTTP PoC exploits across 6 vulnerability classes & chained attacks",
+      "Autonomous Blue Team surgical patching with exploit replay & regression verification",
+      "Live attack-surface graph & SHA-256 tamper-evident Battle Ledger",
+    ],
+    recognition: [
+      "100% local, zero-cost loopback cyber range",
+      "Complete enterprise documentation suite (ADRs, STRIDE, API spec)",
+    ],
+  },
+  {
+    title: "VoxGuard",
+    link: "https://github.com/Ayushanibarik/voxguard",
+    linkLabel: "github repo",
+    year: 2026,
+    tagline: "Real-Time Voice Deepfake, SIM-Swap & Vishing Defense Platform.",
+    description: `A streaming telephony defense engine that detects AI voice clones, SIM-swap/VoIP carrier spoofing, and live social-engineering attacks mid-call within a sub-300 ms frame budget.
+
+    Combines a Python FastAPI 16 kHz PCM DSP and ONNX anti-spoof worker (AASIST/RawNet2), a Node/Fastify control plane with Sinch Voice/Number Lookup/WhatsApp webhooks and Argon2id RBAC, an autonomous AI honeypot with prompt-injection defense, and a Next.js Command Center featuring live waveforms, FFT spectrograms, and a SHA-256 forensic ledger.`,
+    techStack: [
+      "TypeScript",
+      "Next.js",
+      "Fastify",
+      "Python",
+      "FastAPI",
+      "ONNX / AASIST",
+      "PostgreSQL & Redis",
+      "Sinch API",
+    ],
+    highlights: [
+      "Sub-300 ms streaming deepfake & vishing detection with WebSocket /ws/analyze",
+      "Multi-turn social-engineering state machine, PII redaction & calibrated risk fusion",
+      "AI honeypot diversion with canary guard, HMAC webhooks & SHA-256 evidence ledger",
+    ],
+    recognition: [
+      "Dual-mode gateway: simulated zero-cost demo & live Sinch telephony stack",
+      "Production-hardened with Argon2id auth, rate limits & circuit breakers",
+    ],
+  },
+  {
+    title: "GreenCompute AI",
+    link: "https://github.com/Ayushanibarik/GreenAi",
+    linkLabel: "github repo",
+    year: 2026,
+    tagline: "Full-Stack AI Energy & Carbon Footprint Benchmarking Platform.",
+    description: `A full-stack sustainability platform for measuring, benchmarking, and optimizing the energy consumption and CO₂-equivalent emissions of machine learning training and inference workloads.
+
+    Unifies software power estimation (CodeCarbon, RAPL/NVML), optional ESP32 + INA219 hardware current/voltage sensor streaming over WiFi, a reproducible ML benchmark runner (mean ± std), a FastAPI analytics backend, and a React + Vite comparison dashboard.`,
+    techStack: [
+      "Python",
+      "FastAPI",
+      "PyTorch",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "ESP32 / C++",
+      "Docker",
+    ],
+    highlights: [
+      "Software power monitoring (CodeCarbon, RAPL/NVML) + ESP32/INA219 hardware sensors",
+      "Reproducible ML benchmark runner with warmup, fixed sampling & mean ± std stats",
+      "Grid carbon-intensity CO₂e estimator with real-time comparison dashboard & exports",
+    ],
+    recognition: [
+      "Sustainable AI & green computing observability platform",
+      "End-to-end 6-module containerized architecture",
+    ],
+  },
+  {
+    title: "CycleAware (PMOS)",
+    link: "https://github.com/Ayushanibarik/PMOS",
+    linkLabel: "github repo",
+    year: 2026,
+    tagline: "Women's Hormonal Health & Early-Pattern Intelligence Platform.",
+    description: `A privacy-first full-stack digital health platform aligned with the 2023 International PCOS/PMOS Guidelines and India's DPDP Act 2023 for structured longitudinal cycle, symptom, and clinical lab tracking.
+
+    Features a longitudinal menstrual cycle engine with conservative statistical prediction windows (requiring ≥ 3 cycles to avoid false precision), multi-domain severity journaling, physiological/assay records (AMH, Testosterone, TSH, Glucose), and transparent evidence-based observation cards with adolescent safeguards.`,
+    techStack: [
+      "TypeScript",
+      "React",
+      "Tailwind CSS",
+      "Python",
+      "FastAPI",
+      "Docker",
+    ],
+    highlights: [
+      "Longitudinal cycle engine with guideline-backed ovulatory bounds & rolling prediction",
+      "Multi-domain symptom journaling (skin, hair, metabolic, wellbeing) & clinical labs",
+      "2023 evidence-based rule engine with adolescent safeguards & DPDP Act 2023 privacy",
+    ],
+    recognition: [
+      "Non-diagnostic clinical consultation empowerment platform",
+      "Built for transparent, culturally contextualized South Asian reference ranges",
+    ],
+  },
+  {
+    title: "Deepfake Detection",
+    link: "https://github.com/Ayushanibarik/deepfake-video-detection",
+    linkLabel: "github repo",
+    year: 2026,
+    tagline: "Multi-Expert Forensic Deepfake Video Authentication System.",
+    description: `A 7-stage, 5-expert forensic video authentication pipeline engineered to detect face swaps, reenactments, lip-sync synthesis, and generative video artifacts via temperature-calibrated late fusion.
+
+    Combines EfficientNet-B0 spatial forensics, 2D FFT + radial MLP frequency analysis, BiGRU + attention temporal tracking, biological cues (EAR blinks + rPPG pulse), and SyncNet audio-visual lip-sync verification with Grad-CAM heatmaps and cryptographic SHA-256 JSON evidence reports.`,
+    techStack: [
+      "Python",
+      "PyTorch",
+      "FastAPI",
+      "EfficientNet-B0",
+      "2D FFT / Radial MLP",
+      "BiGRU + Attention",
+      "SyncNet",
+      "Docker",
+    ],
+    highlights: [
+      "5-expert late fusion across spatial, frequency, temporal, biology & AV lip-sync cues",
+      "Quality-aware weight attenuation with missing-expert handling & temperature scaling",
+      "Grad-CAM explainability, score timelines & SHA-256 forensic evidence reports",
+    ],
+    recognition: [
+      "32/32 automated forensic pipeline tests passing",
+      "Enterprise-clean media authenticity architecture",
+    ],
+  },
 ];
 
 gsap.set(".projectoverlay .colordivs", {
@@ -465,7 +606,7 @@ projectBox.forEach((box, index) => {
                 </div>
               </div>
               <div class="livelink mt-[3vw] md:mt-[1vw]">
-                <a target="_blank" href= ${project.link}>
+                <a target="_blank" rel="noopener noreferrer" href="${project.link}">
                   <div
                     class="buttondiv w-fit border border-white cursor-pointer px-[3vw] md:px-[2vw] py-[1.5vw] md:py-[0.65vw] bg-[#141618]"
                   >
@@ -473,12 +614,12 @@ projectBox.forEach((box, index) => {
                       <h2
                         class="text-white text-[4vw] md:text-[1.3vw] leading-[1]"
                       >
-                        live link
+                        ${project.linkLabel || "live link"}
                       </h2>
                       <h2
                         class="text-white text-[4vw] md:text-[1.3vw] leading-[1]"
                       >
-                        live link
+                        ${project.linkLabel || "live link"}
                       </h2>
                     </div>
                   </div>
